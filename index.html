@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automate Tech — David | AI, AV & Tech Integration</title>
+  <meta name="description" content="AI phone agents, AV production, and tech integration for Sebring businesses. Modern solutions for old systems.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%236366f1'/><text x='16' y='22' text-anchor='middle' font-size='18' font-weight='bold' fill='white'>A</text></svg>">
+</head>
+<body>
+
+  <!-- Background -->
+  <div class="bg-grid"></div>
+  <div class="bg-gradient-orb"></div>
+  <div class="bg-gradient-orb-2"></div>
+
+  <!-- Header -->
+  <header id="header">
+    <nav>
+      <a href="/" class="logo" onclick="navigate('home')">
+        <div class="logo-icon">A</div>
+        Automate Tech
+      </a>
+      <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active" onclick="navigate('home')">Home</a></li>
+        <li><a href="#ai-services" onclick="navigate('ai-services')">AI Services</a></li>
+        <li><a href="#av-services" onclick="navigate('av-services')">AV Services</a></li>
+        <li><a href="#tech" onclick="navigate('tech')">Tech</a></li>
+        <li><a href="#about" onclick="navigate('about')">About</a></li>
+        <li><a href="#contact" onclick="navigate('contact')" class="nav-cta">Get Started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HOME ===================== -->
+    <div class="page active" id="page-home">
+      <section class="hero">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available Now — Sebring, FL
+        </div>
+        <h1>
+          Modern Tech for<br>
+          <span class="highlight">Real World Business</span>
+        </h1>
+        <p>
+          AI phone agents that answer 24/7. AV systems that actually work.
+          Old tech connected to new. One call gets it done.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary btn-large" onclick="navigate('contact')">Let's Talk →</a>
+          <a href="#ai-services" class="btn btn-secondary btn-large" onclick="navigate('ai-services')">See Services</a>
+        </div>
+      </section>
+
+      <section class="section" id="services-overview">
+        <div class="section-header">
+          <span class="section-tag">What I Do</span>
+          <h2>Three areas. One mission.</h2>
+          <p>AI automation, AV production, and tech integration — helping Sebring businesses work smarter, sound better, and stay current.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon ai">🤖</div>
+            <h3>AI Phone Agents</h3>
+            <p>Never miss a call again. 24/7 AI receptionist that books appointments, answers questions, and handles your busy hours — sounds like a real person.</p>
+            <a href="#ai-services" class="service-link" onclick="navigate('ai-services')">See Plans →</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon av">🎚️</div>
+            <h3>Audio & Visual Production</h3>
+            <p>Church sound systems, live streaming, recording setups, and event production. From one microphone to a full broadcast rig.</p>
+            <a href="#av-services" class="service-link" onclick="navigate('av-services')">Learn More →</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon tech">🔧</div>
+            <h3>Tech Integration</h3>
+            <p>Connecting old systems to new technology. Network setup, automation, smart systems — making your existing equipment work like it's 2026.</p>
+            <a href="#tech" class="service-link" onclick="navigate('tech')">Learn More →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="cta-banner">
+          <h2>Ready to level up?</h2>
+          <p>$100 setup. No contracts. Cancel anytime. Let's make your business run smoother today.</p>
+          <a href="#contact" class="btn btn-primary btn-large" onclick="navigate('contact')">Get Started</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================== AI SERVICES ===================== -->
+    <div class="page" id="page-ai-services">
+      <section class="service-hero">
+        <div class="hero-badge" style="margin-bottom: 16px;">
+          <span class="dot"></span>
+          AI Services
+        </div>
+        <h1>AI That Answers the Phone</h1>
+        <p>Your customers call. Your AI picks up. Appointments get booked. Questions get answered. You stay focused on the work.</p>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="section-header">
+          <span class="section-tag">Pricing</span>
+          <h2>Simple plans. No surprises.</h2>
+          <p>$100 setup. Month-to-month. Cancel when you want.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-name">Bronze</div>
+            <div class="pricing-price">$49<span>/mo</span></div>
+            <p class="pricing-desc">After-hours coverage</p>
+            <ul class="pricing-features">
+              <li>Evening & weekend call answering</li>
+              <li>Hours, directions, FAQ</li>
+              <li>Message taking & forwarding</li>
+              <li>SMS notifications for missed calls</li>
+              <li>Custom voicemail greeting</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" onclick="navigate('contact')" style="width:100%;justify-content:center;">Get Started</a>
+          </div>
+
+          <div class="pricing-card featured">
+            <div class="pricing-name">Silver</div>
+            <div class="pricing-price">$99<span>/mo</span></div>
+            <p class="pricing-desc">24/7 AI receptionist</p>
+            <ul class="pricing-features">
+              <li>24/7 call answering — all day, every day</li>
+              <li>Appointment booking & scheduling</li>
+              <li>Smart FAQ — trained on your business</li>
+              <li>Urgent call forwarding to your phone</li>
+              <li>Custom voice — sounds like your team</li>
+              <li>Call log & insights dashboard</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" onclick="navigate('contact')" style="width:100%;justify-content:center;">Get Started</a>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-name">Gold</div>
+            <div class="pricing-price">$149<span>/mo</span></div>
+            <p class="pricing-desc">Premium custom setup</p>
+            <ul class="pricing-features">
+              <li>Everything in Silver, plus:</li>
+              <li>Fully custom voice & personality</li>
+              <li>Booking system integration</li>
+              <li>Multi-line support</li>
+              <li>CRM & calendar sync</li>
+              <li>Priority support & setup</li>
+              <li>Monthly performance report</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" onclick="navigate('contact')" style="width:100%;justify-content:center;">Get Started</a>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:60px;">
+          <div style="display:inline-block;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:32px 40px;text-align:left;max-width:600px;">
+            <h3 style="margin-bottom:12px;">What businesses use it for</h3>
+            <ul class="pricing-features" style="margin-bottom:0;">
+              <li>Auto repair shops — book appointments while elbows deep in an engine</li>
+              <li>Salons & barbers — take booking calls during cuts</li>
+              <li>Restaurants — handle takeout orders without putting people on hold</li>
+              <li>Medical offices — after-hours appointment scheduling</li>
+              <li>HVAC & plumbers — never miss an emergency call</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================== AV SERVICES ===================== -->
+    <div class="page" id="page-av-services">
+      <section class="service-hero">
+        <div class="hero-badge" style="margin-bottom: 16px;">
+          <span class="dot"></span>
+          AV Services
+        </div>
+        <h1>Audio & Visual Production</h1>
+        <p>Complete AV solutions for churches, events, and businesses. From sound system design to live streaming — I bring the full studio to you.</p>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="features-list">
+          <div class="feature-item">
+            <div class="feature-num">01</div>
+            <div class="feature-content">
+              <h3>Church Sound Systems</h3>
+              <p>Full setup, tuning, and operation of sanctuary sound systems. Microphones, mixers, monitors, and room EQ — making sure every word lands clear.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">02</div>
+            <div class="feature-content">
+              <h3>Live Streaming & Broadcast</h3>
+              <p>Multi-camera live streaming for services, events, and conferences. Mix-minus audio, camera switching, and delivery to YouTube, Facebook, or your own platform.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">03</div>
+            <div class="feature-content">
+              <h3>Recording & Production</h3>
+              <p>Studio-quality recording for music, sermons, podcasts, and content. Mixing, mastering, and post-production with professional-grade gear.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">04</div>
+            <div class="feature-content">
+              <h3>Event Production</h3>
+              <p>End-to-end AV for events — conferences, weddings, concerts. Sound reinforcement, lighting coordination, video projection, and a tech crew that shows up early.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">05</div>
+            <div class="feature-content">
+              <h3>System Upgrades & Troubleshooting</h3>
+              <p>Got a system that's humming or cutting out? I'll diagnose, fix, and upgrade your existing AV infrastructure. Old gear doesn't mean bad sound.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-banner" style="margin-top:60px;">
+          <h2>Need better sound?</h2>
+          <p>Whether it's a sanctuary, a studio, or a stage — let's talk about what you're trying to do and make it happen.</p>
+          <a href="#contact" class="btn btn-primary btn-large" onclick="navigate('contact')">Talk AV →</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================== TECH ===================== -->
+    <div class="page" id="page-tech">
+      <section class="service-hero">
+        <div class="hero-badge" style="margin-bottom: 16px;">
+          <span class="dot"></span>
+          Tech Integration
+        </div>
+        <h1>Old Systems. New Tech.</h1>
+        <p>Bridging the gap between legacy equipment and modern solutions. I make your existing setup work like it was built yesterday.</p>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="features-list">
+          <div class="feature-item">
+            <div class="feature-num">01</div>
+            <div class="feature-content">
+              <h3>Network Setup & Security</h3>
+              <p>Reliable WiFi and wired networks for businesses, churches, and venues. VLAN segmentation, guest networks, and security that keeps your data safe.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">02</div>
+            <div class="feature-content">
+              <h3>Automation & Smart Systems</h3>
+              <p>Connect your lights, cameras, thermostats, and AV gear into one smart system. Control from your phone. Schedule events. Stop running around flipping switches.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">03</div>
+            <div class="feature-content">
+              <h3>Legacy System Integration</h3>
+              <p>Got an old phone system, a dated security setup, or equipment that's "still fine but doesn't talk to anything new"? I bridge that gap — no rip-and-replace needed.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">04</div>
+            <div class="feature-content">
+              <h3>IT Support & Consulting</h3>
+              <p>Ongoing tech support for small businesses that don't have an IT guy. Computer issues, server maintenance, cloud migration, data backups — I'm your guy.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-num">05</div>
+            <div class="feature-content">
+              <h3>Custom Software & Automation</h3>
+              <p>Need something specific? Custom tools, scripts, automations, and AI integrations built for your unique workflow. If you can dream it, we can probably build it.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-banner" style="margin-top:60px;">
+          <h2>Tech not keeping up?</h2>
+          <p>Let's take what you have and make it better. No jargon, no upsells — just solutions that work.</p>
+          <a href="#contact" class="btn btn-primary btn-large" onclick="navigate('contact')">Fix My Tech →</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================== ABOUT ===================== -->
+    <div class="page" id="page-about">
+      <section class="service-hero">
+        <div class="hero-badge" style="margin-bottom: 16px;">
+          <span class="dot"></span>
+          About
+        </div>
+        <h1>Built Different</h1>
+        <p>Music tech background. Hands-on builder. Digital brother to the businesses I serve.</p>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="about-grid">
+          <div class="about-content">
+            <h2>Who I Am</h2>
+            <p>
+              I'm David — a multi-instrumentalist, audio engineer, and tech builder based in 
+              Sebring, FL. I've got a degree in Computer & Recording Arts and I've spent years 
+              behind mixing boards, under server racks, and in code editors.
+            </p>
+            <p>
+              I play keys at my church. I build AI systems that answer phones. I wire up sound 
+              systems so the message lands. I connect old equipment to new technology so nothing 
+              gets left behind.
+            </p>
+            <p>
+              I don't sell what you don't need. I figure out what's <em>actually</em> wrong, 
+              fix it, and move on. No fluff, no upsell, no "we need to rip everything out."
+            </p>
+            <p>
+              Whether you need an AI receptionist, a sanctuary mix that sounds clean, or a 
+              server that doesn't crash on Sunday — I'm your guy.
+            </p>
+          </div>
+          <div class="about-skills">
+            <div class="skill-item">
+              <span class="emoji">🎹</span>
+              <h4>Multi-Instrumentalist</h4>
+              <p>Keys, guitar, bass, drums</p>
+            </div>
+            <div class="skill-item">
+              <span class="emoji">🎚️</span>
+              <h4>Recording Arts Degree</h4>
+              <p>Computer & Recording Arts</p>
+            </div>
+            <div class="skill-item">
+              <span class="emoji">🤖</span>
+              <h4>AI & Automation</h4>
+              <p>Voice agents, chatbots, workflow</p>
+            </div>
+            <div class="skill-item">
+              <span class="emoji">🔊</span>
+              <h4>Live Sound</h4>
+              <p>Church & event production</p>
+            </div>
+            <div class="skill-item">
+              <span class="emoji">🌐</span>
+              <h4>Network Infrastructure</h4>
+              <p>Wiring, routing, security</p>
+            </div>
+            <div class="skill-item">
+              <span class="emoji">💻</span>
+              <h4>Full-Stack Builds</h4>
+              <p>Custom software & integrations</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================== CONTACT ===================== -->
+    <div class="page" id="page-contact">
+      <section class="service-hero">
+        <div class="hero-badge" style="margin-bottom: 16px;">
+          <span class="dot"></span>
+          Get In Touch
+        </div>
+        <h1>Let's Build Something</h1>
+        <p>AI, AV, or tech — tell me what you need and I'll figure out the rest.</p>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Reach Out</h3>
+            <p>
+              Quickest way to get me? Just call or text. If I'm on a gig, I'll get back to you 
+              same day. Let's figure out what you need and make a plan.
+            </p>
+
+            <div class="contact-detail">
+              <div class="icon">📞</div>
+              <div>
+                <div class="label">Phone / Text</div>
+                <div class="value">[Your Number Here]</div>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon">📧</div>
+              <div>
+                <div class="label">Email</div>
+                <div class="value">[your@email.com]</div>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon">📍</div>
+              <div>
+                <div class="label">Location</div>
+                <div class="value">Sebring, FL</div>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon">🕐</div>
+              <div>
+                <div class="label">Availability</div>
+                <div class="value">Mon-Sat | Mornings to Evening</div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" onsubmit="handleForm(event)">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" placeholder="(863) 555-0123" required>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label>What do you need?</label>
+              <select>
+                <option value="">Select a service...</option>
+                <option>AI Phone Agent</option>
+                <option>AV / Sound System</option>
+                <option>Live Streaming</option>
+                <option>Tech Integration / IT</option>
+                <option>Network Setup</option>
+                <option>Automation / Smart System</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Tell me about it</label>
+              <textarea placeholder="What's going on? What do you need help with?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-large" style="width:100%;justify-content:center;">Send Message →</button>
+          </form>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">Automate Tech</div>
+      <p class="footer-tagline">AI · AV · Tech Integration — Sebring, FL</p>
+      <div class="footer-links">
+        <a href="#home" onclick="navigate('home')">Home</a>
+        <a href="#ai-services" onclick="navigate('ai-services')">AI</a>
+        <a href="#av-services" onclick="navigate('av-services')">AV</a>
+        <a href="#tech" onclick="navigate('tech')">Tech</a>
+        <a href="#about" onclick="navigate('about')">About</a>
+        <a href="#contact" onclick="navigate('contact')">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Automate Tech. Built in Sebring, FL.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
